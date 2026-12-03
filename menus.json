@@ -1,18 +1,18 @@
 {
-  "generated": "2026-12-02T07:25:12.423779+01:00",
-  "date": "02.12.2026",
-  "dayName": "Streda",
+  "generated": "2026-12-03T11:04:43.285150+01:00",
+  "date": "03.12.2026",
+  "dayName": "Štvrtok",
   "lunchbreak": {
     "sections": [
       {
         "title": "🥣 Polievky",
         "items": [
           {
-            "name": "Pórkovo-zemiakový krém, bylinkové krutóny",
+            "name": "Šošovicová na kyslo so zemiakmi a kôprom",
             "price": "v cene menu"
           },
           {
-            "name": "Slepačí vývar s pečienkovými haluškami",
+            "name": "Slepačí vývar so zeleninou a rezancami",
             "price": "v cene menu"
           }
         ]
@@ -21,11 +21,11 @@
         "title": "🍖 Mäsové menu",
         "items": [
           {
-            "name": "A, 140g/200g Morčacie curry Butter masala s kokosovým mliekom, pilaf basmati ryža s pečenou zeleninou, papadam",
+            "name": "A, 140g/200g Honey garlic Chicken Bowl – kuracie kúsky v cestíčku obalené v medovo-cesnakovej omáčke so sezamom, jazmínová ryža s vínom mirin, nakladaná mrkva, wakame riasy, mungo klíčky",
             "price": "9.50 €"
           },
           {
-            "name": "B, 150g/200g Bao s trhaným rebierkom v hoisin marináde s jarnou cibuľkou, šalát z pečenej mrkvy s pak choi a reďkovkou, wasabi majonéza, zemiakové chipsy",
+            "name": "B, 150g/200g Ayares – grilovaný arabský chlieb plnený hovädzím mäsom a syrom feta, pečené zemiaky, šalátik, mätový dip",
             "price": "10.40 €"
           }
         ]
@@ -34,7 +34,7 @@
         "title": "🥗 Bezmäsité menu",
         "items": [
           {
-            "name": "C, 180g/200g Mrkvové karbonátky s údeným syrom a zelerom, petržlenové zemiaky, šalát s červenou reďkovkou, ranch dip",
+            "name": "C, 180g/200g Gyóza – zeleninová gyóza, šalát z pečenej mrkvy s pak choi, sézamom a limetkou, teriyaki omáčka, farebný sezam",
             "price": "9.30 €"
           }
         ]
@@ -43,11 +43,11 @@
         "title": "⭐ Špeciál menu",
         "items": [
           {
-            "name": "180g/200g Teľací paprikáš, bezlepkové bylinkové halušky, kyslá smotana",
-            "price": "12.90 €"
+            "name": "200g/300g Kačka – konfitované kačacie stehno barbarie, dusená červená kapusta, domáca parená knedľa, mastená lokša a lokša plnená kačacími pečienkami",
+            "price": "13.90 €"
           },
           {
-            "name": "0,6l Sviatočná kapustnica s bravčovým mäsom, údeným kolenom, mäsovými guľkami, klobásou a lesnými hubami, maďarský kváskový chlieb, kyslá smotana (1,7) – podávané bez dennej polievky",
+            "name": "0,6l Ukrajinský Boršč z hovädzieho a bravčového mäsa so zeleninou, pelmene, maďarský kváskový chlieb, kyslá smotana (1,7,9) – podávané bez dennej polievky",
             "price": "9.50 €"
           }
         ]
@@ -64,32 +64,32 @@
             "price": "1 €"
           },
           {
-            "name": "Čínska ostro – kyslá polievka",
+            "name": "Minestrone",
             "price": "1 €"
           },
           {
-            "name": "Tortilla plnená kuracím BBQ a zeleninou, steakové hranolky, dresing",
-            "price": "8.40 €"
-          },
-          {
-            "name": "Bowl kura (kuracie kúsky, jazmínová ryža, zelenina, edamame, mango, sezam, dresing)",
-            "price": "8.90 €"
-          },
-          {
-            "name": "Námornické hovädzie soté s vareným vajíčkom, ryža, kyslá uhorka",
-            "price": "8.40 €"
-          },
-          {
-            "name": "Vyprážané mini rezne z panenky, zemiaková kaša, uhorkový šalát so smotanou",
+            "name": "Bravčová panenka v slaninke, hríbová omáčka, 1/2 ryža, 1/2 hranolky",
             "price": "9.40 €"
+          },
+          {
+            "name": "Bowl losos (grilovaný losos, jazmínová ryža, zelenina, edamame, mango, sezam, dresing)",
+            "price": "10.90 €"
+          },
+          {
+            "name": "Lasagne s kuracím mäsom, pomodoro omáčka",
+            "price": "8.40 €"
+          },
+          {
+            "name": "Hovädzí Stroganov, steakové hranolky",
+            "price": "8.90 €"
           },
           {
             "name": "Vyprážaný karfiol, varené zemiaky, tatárska omáčka",
             "price": "7.90 €"
           },
           {
-            "name": "Grilovaná morka v celku cca 15 kg,príloha podľa ponuky, omáčka podľa ponuky",
-            "price": "9.90 €"
+            "name": "Kurací Černohorský rezeň, zemiaková kaša, kyslá uhorka",
+            "price": "8.40 €"
           }
         ]
       },
@@ -97,24 +97,61 @@
         "title": "🌱 Vegánske menu",
         "items": [
           {
-            "name": "Tom-kha-kai (Thajská polievka)",
+            "name": "Zemiaková polievka na kyslo",
             "price": "1 €"
           },
           {
-            "name": "Vyprážaný syr v kukuričnej strúhanke, hranolky, tatárska omáčka",
+            "name": "Syrovo – šampiónový špíz v bylinkovom cestíčku, varené zemiaky, BBQ dresing",
             "price": "8.40 €"
           },
           {
-            "name": "Tofu zapekané s broskyňou a syrom, 1/2 anglická zelenina, 1/2 ryža",
+            "name": "Dukátové buchtičky, vanilkový puding",
             "price": "8.40 €"
           },
           {
-            "name": "Tortila Mexiko (tofu, zelenina, fazuľa), listový šalát, dip",
+            "name": "Grilované údené tofu, hummus z červenej šošovice, pečená cvikla, pita chlieb",
             "price": "8.40 €"
           },
           {
             "name": "Bowl tofu (údené tofu, jazmínová ryža, zelenina, edamame, mango, sezam, dresing)",
             "price": "8.90 €"
+          }
+        ]
+      },
+      {
+        "title": "📋 Stála ponuka",
+        "items": [
+          {
+            "name": "Vyprážaný bravčový rezeň, príloha podľa dennej ponuky",
+            "price": "7.90 €"
+          },
+          {
+            "name": "Vyprážaný kurací rezeň, príloha podľa dennej ponuky",
+            "price": "7.90 €"
+          },
+          {
+            "name": "Vyprážaná morská šťuka s varenými zemiakmi, domáca tatárska omáčka",
+            "price": "7.90 €"
+          },
+          {
+            "name": "Vyprážaný syr Eidam, varené zemiaky, tatárska omáčka",
+            "price": "7.90 €"
+          },
+          {
+            "name": "Grilovaný Encián, varené zemiaky, brusnice",
+            "price": "7.90 €"
+          },
+          {
+            "name": "TATÁRSKA OMÁČKA",
+            "price": "1 €"
+          },
+          {
+            "name": "HORČICA",
+            "price": "0.90 €"
+          },
+          {
+            "name": "KEČUP",
+            "price": "0.90 €"
           }
         ]
       }
@@ -130,27 +167,52 @@
             "price": "0.70€"
           },
           {
-            "name": "Ostro - kyslá polievka s kuracím mäsom",
-            "price": "0.90€"
+            "name": "Paradajková polievka so syrom",
+            "price": "0.8€"
           },
           {
-            "name": "Kurací rezeň vyprážaný v sezame, steakové hranolky, dresing",
+            "name": "Kurací gyros, steakové hranolky, tzatziki",
             "price": "8.60€"
           },
           {
-            "name": "Kurací rezeň vyprážaný v sezame, čerstvá zelenina",
+            "name": "Kurací gyros, čerstvá zelenina",
             "price": "8.60€"
           },
           {
-            "name": "Bravčová kapusta Koložvárska, varené zemiaky",
+            "name": "Bravčový rezeň v Parížskom cestíčku, ryža",
             "price": "8.40€"
           },
           {
-            "name": "Teľací Zuricher (smotana, šampiňóny, biele víno), ryža",
-            "price": "9.90€"
+            "name": "Bravčová panenka na zelených fazuľkách, varené baby zemiaky",
+            "price": "8.90€"
           },
           {
-            "name": "Tofu pečené v bylinkovom cestíčku, zemiakovo - batátové pyré, šalát",
+            "name": "Bryndzové pirohy, kyslá smotana, slaninka",
+            "price": "8.40€"
+          }
+        ]
+      },
+      {
+        "title": "📋 Stála ponuka",
+        "items": [
+          {
+            "name": "Poké Bowl (kurací alebo tofu)",
+            "price": "8.90€"
+          },
+          {
+            "name": "Poké Bowl losos",
+            "price": "10.90€"
+          },
+          {
+            "name": "Vyprážaný syr s hranolkami a domácou tatárskou omáčkou",
+            "price": "7.90€"
+          },
+          {
+            "name": "Vyprážaný kurací rezeň s prílohou podľa želania",
+            "price": "8.40€"
+          },
+          {
+            "name": "Vyprážaný bravčový rezeň s prílohou podľa želania",
             "price": "8.40€"
           }
         ]
