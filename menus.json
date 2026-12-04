@@ -1,58 +1,9 @@
 {
-  "generated": "2026-12-04T17:49:51.211586+01:00",
+  "generated": "2026-12-04T18:36:05.742718+01:00",
   "date": "04.12.2026",
   "dayName": "Piatok",
   "lunchbreak": {
-    "sections": [
-      {
-        "title": "🥣 Polievky",
-        "items": [
-          {
-            "name": "Hrachová s pečenou klobáskou",
-            "price": "v cene menu"
-          },
-          {
-            "name": "Zeleninová s kalerábom, karfiólom, hráškom a quinoa",
-            "price": "v cene menu"
-          }
-        ]
-      },
-      {
-        "title": "🍖 Mäsové menu",
-        "items": [
-          {
-            "name": "A, 140g/200g Kuracie rezníky v panko strúhanke, šťuchané zemiaky s restovanou cibuľkou a bylinkami, domáca čalamáda",
-            "price": "9.50 €"
-          },
-          {
-            "name": "B, 150g/200g Fish & Chips – vyprážaná divoká kanadská šťuka v pivnom cestíčku, hráškové pyré, hranolky, tatarska omáčka",
-            "price": "10.50 €"
-          }
-        ]
-      },
-      {
-        "title": "🥗 Bezmäsité menu",
-        "items": [
-          {
-            "name": "C, 150g/200g Grilovaný encián zapečený s medom a orechmi, petržlenové zemiaky, jablkovo-chrenový dressing, miešaný šalátik",
-            "price": "9.30 €"
-          }
-        ]
-      },
-      {
-        "title": "⭐ Špeciál menu",
-        "items": [
-          {
-            "name": "350g Lievance s karamelizovanými jablkami, škoricou, vanilkovo-citrónová omáčka, slaný karamel",
-            "price": "8.90 €"
-          },
-          {
-            "name": "0,6l Ukrajinský Boršč z hovädzieho a bravčového mäsa so zeleninou, pelmene, maďarský kváskový chlieb, kyslá smotana (1,7,9) – podávané bez dennej polievky",
-            "price": "9.50 €"
-          }
-        ]
-      }
-    ]
+    "sections": []
   },
   "fp": {
     "sections": [
