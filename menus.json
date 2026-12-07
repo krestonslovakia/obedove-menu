@@ -1,9 +1,58 @@
 {
-  "generated": "2026-12-04T18:36:05.742718+01:00",
-  "date": "04.12.2026",
-  "dayName": "Piatok",
+  "generated": "2026-12-07T22:40:31.591016+01:00",
+  "date": "07.12.2026",
+  "dayName": "Pondelok",
   "lunchbreak": {
-    "sections": []
+    "sections": [
+      {
+        "title": "🥣 Polievky",
+        "items": [
+          {
+            "name": "Paradajková polievka s bazalkou",
+            "price": "v cene menu"
+          },
+          {
+            "name": "Hovädzí vývar so zeleninou a pečeňové halušky",
+            "price": "v cene menu"
+          }
+        ]
+      },
+      {
+        "title": "🍖 Mäsové menu",
+        "items": [
+          {
+            "name": "A, 140g/200g Thajské červené morčacie curry s kokosovým mliekom a zeleninou, jazmínová ryža, mungo klíčky, thajská bazalka",
+            "price": "9.50 €"
+          },
+          {
+            "name": "B, 130g/200g Medailóniky z panenky v slivkovo-vínovej omáčke, restované fazuľky s medom a chilli, šťuchané zemiaky so slaninkou (-)",
+            "price": "9.90 €"
+          }
+        ]
+      },
+      {
+        "title": "🥗 Bezmäsité menu",
+        "items": [
+          {
+            "name": "C, 350g Špenátové lasagne s ricottou zapečené s mozzarellou, krémová špenátová omáčka, rukola",
+            "price": "9.50 €"
+          }
+        ]
+      },
+      {
+        "title": "⭐ Špeciál menu",
+        "items": [
+          {
+            "name": "200g/300g Kačka – konfitované kačacie stehno barbarie, dusená červená kapusta, domáca parená knedľa, mastená lokša a lokša plnená kačacími pečienkami",
+            "price": "13.90 €"
+          },
+          {
+            "name": "0,6l Sviatočná kapustnica s bravčovým mäsom,údeným kolenom,mäsovými guľkami, klobásou a lesnými hubami, maďarský kváskový chlieb, kyslá smotana (1,7) – podávané bez dennej polievky",
+            "price": "9.50 €"
+          }
+        ]
+      }
+    ]
   },
   "fp": {
     "sections": [
@@ -11,36 +60,36 @@
         "title": "🍽️ Denné menu",
         "items": [
           {
-            "name": "Hovädzí vývar s cestovinou",
+            "name": "Zeleninový vývar s cestovinou",
             "price": "1 €"
           },
           {
-            "name": "Špenátová krémová polievka",
+            "name": "Hrachová polievka",
             "price": "1 €"
           },
           {
-            "name": "Kurací steak na provensálskej omáčke, volské oko, viedenská cibuľka, ryža",
+            "name": "Kuracie prsia zapekané so šunkou, omáčka 4 druhy syra, 1/2 ryža, 1/2 hranolky",
             "price": "8.40 €"
           },
           {
-            "name": "Bowl kura (jazmínová ryža, zelenina, edamame, mango, sezam, dresing)",
+            "name": "Bowl kura (kuracie kúsky, jazmínová ryža, zelenina, edamame, mango, sezam, dresing)",
             "price": "8.90 €"
           },
           {
-            "name": "Živánska pochúťka na plechu, kyslá uhorka",
+            "name": "Pečená krkovička na cesnaku, dusená červená kapusta, domáca knedľa",
             "price": "8.40 €"
           },
           {
-            "name": "Vyprážané syrové duo (mozzarella, Eidam), steakové hranolky, tatarská omáčka",
+            "name": "Kurací perkelt, domáce halušky",
             "price": "8.40 €"
           },
           {
-            "name": "Domáce šišky s džemom",
+            "name": "Bryndzové pirohy, kyslá smotana, oravská slaninka",
             "price": "7.90 €"
           },
           {
-            "name": "Kurací Černohorský rezeň, zemiaková kaša, kyslá uhorka",
-            "price": "8.40 €"
+            "name": "Bravčová panenka v slaninke, hríbová omáčka, pečené zemiaky",
+            "price": "8.90 €"
           }
         ]
       },
@@ -48,23 +97,23 @@
         "title": "🌱 Vegánske menu",
         "items": [
           {
-            "name": "Zelerový krém",
+            "name": "Kalerábová polievka s mrkvou, cícerom a ligurčekom",
             "price": "1 €"
           },
           {
-            "name": "Šampiónovo – hrášková masala, Naan chlieb",
+            "name": "Domáce strapačky s tempehom",
             "price": "8.40 €"
           },
           {
-            "name": "Domáce langoše, vegan smotana, kečup, syr",
+            "name": "Robi pikantný guláš, domáca knedľa",
             "price": "8.40 €"
           },
           {
-            "name": "Gratinovaná brokolica so „syrom“, pečené baby zemiaky",
+            "name": "Zeleninové rizoto s kari korením a arašidmi, rukola s cherry paradajkami",
             "price": "8.40 €"
           },
           {
-            "name": "Bowl tofu (údené tofu, jazmínová ryža, zelenina, edamame, mango, sezam, dresing)",
+            "name": "Bowl tempeh (jazmínová ryža, zelenina, edamame, mango, sezam, dresing)",
             "price": "8.90 €"
           }
         ]
@@ -77,31 +126,31 @@
         "title": "🍽️ Denné menu",
         "items": [
           {
-            "name": "Slepačí vývar so zeleninou a rezancami",
-            "price": "0.70€"
-          },
-          {
-            "name": "Hráškový krém s čerstvou mätou",
+            "name": "Hrstková polievka",
             "price": "0.80€"
           },
           {
-            "name": "Kuracie prsia vyprážané v panko strúhanke, gratinované zemiaky",
+            "name": "Rascová polievka so zeleninou",
+            "price": "0.70€"
+          },
+          {
+            "name": "Kuracia ragú Mexiko (fazuľa, kukurica, chilli), jazmínová ryža",
             "price": "8.60€"
           },
           {
-            "name": "Kuracie prsia vyprážané v panko strúhanke, čerstvá zelenina",
+            "name": "Kuracia ragú Mexiko (fazuľa, kukurica, chilli), dusená zelenina",
             "price": "8.60€"
           },
           {
-            "name": "Bravčové na spôsob Viedenskej roštenky, pražená cibuľka, ryža, uhorka",
+            "name": "Pečená biela jaternica, dusená kyslá kapusta, varené zemiaky",
             "price": "8.40€"
           },
           {
-            "name": "Vyprážané rybie filé, slovenský zemiakový šalát",
-            "price": "8.90€"
+            "name": "Bravčové ragú na čierom pive, tarhoňa",
+            "price": "8.40€"
           },
           {
-            "name": "Domáce buchty na pare s marhuľovým džemom, sladká posýpka, maslo",
+            "name": "Hubové rizoto, strúhaný syr, kyslá uhorka",
             "price": "8.00€"
           }
         ]
