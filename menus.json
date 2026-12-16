@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T05:01:10.559237+01:00",
+  "generated": "2026-12-16T19:48:15.715883+01:00",
   "date": "16.12.2026",
   "dayName": "Streda",
   "lunchbreak": {
@@ -8,11 +8,11 @@
         "title": "🥣 Polievky",
         "items": [
           {
-            "name": "Toskánska paradajková s čerstvým oreganom",
+            "name": "Zelerovo-petržlenový krém s pečeným jablkom a kokosovým mliekom",
             "price": "v cene menu"
           },
           {
-            "name": "Slepačí vývar so zeleninou a rezancami",
+            "name": "Hovädzí vývar so zeleninou a rezancami",
             "price": "v cene menu"
           }
         ]
@@ -21,11 +21,11 @@
         "title": "🍖 Mäsové menu",
         "items": [
           {
-            "name": "A, 140g/200g Kuracie rezne plnené enciánom a panchetou, obalené v bezlepkovej strúhanke so šalviou, varené zemiaky, mrkvový šalátik s jabĺčkom a ananásom",
+            "name": "A, 140g/200g Kuracie curry Korma v krémovej omáčke s kešu orechmi a kokosovým mliekom, pečená basmati ryža s hráškom, papadam, čerstvý koriander",
             "price": "9.50 €"
           },
           {
-            "name": "B, 140g/200g Sviečková na smotane – hovädzia falošná sviečková sous vide, domáca parená knedľa",
+            "name": "B, 130g/200g Trhané rebierko zapečené s cheddarom a slaninkou v kváskovom vajíčkovom chlebíku, americké zemiaky, bylinková majonéza",
             "price": "10.40 €"
           }
         ]
@@ -34,7 +34,7 @@
         "title": "🥗 Bezmäsité menu",
         "items": [
           {
-            "name": "C, 180g/200g Burrito plnené fazuľovým chilli a jazmínovou ryžou, americké zemiaky, šalátik, avokádový dip",
+            "name": "C, 180g/200g Trio syrov – vyprážaný eidam a gouda, grilovaný oštiepok, petržlenové zemiaky, domáca tatárska omáčka",
             "price": "9.50 €"
           }
         ]
