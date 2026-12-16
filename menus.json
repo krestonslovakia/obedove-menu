@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T19:48:15.715883+01:00",
+  "generated": "2026-12-16T20:14:04.205023+01:00",
   "date": "16.12.2026",
   "dayName": "Streda",
   "lunchbreak": {
@@ -8,11 +8,11 @@
         "title": "🥣 Polievky",
         "items": [
           {
-            "name": "Zelerovo-petržlenový krém s pečeným jablkom a kokosovým mliekom",
+            "name": "Harira – marocká cícerová so zeleninou a čerstvým koriandrom",
             "price": "v cene menu"
           },
           {
-            "name": "Hovädzí vývar so zeleninou a rezancami",
+            "name": "Slepačí vývar so zeleninou a rezancami",
             "price": "v cene menu"
           }
         ]
@@ -21,11 +21,11 @@
         "title": "🍖 Mäsové menu",
         "items": [
           {
-            "name": "A, 140g/200g Kuracie curry Korma v krémovej omáčke s kešu orechmi a kokosovým mliekom, pečená basmati ryža s hráškom, papadam, čerstvý koriander",
+            "name": "A, 140g/200g Kačacie pečienky na červenom víne s hruškami a jablkami, dusená ryža, jablkovo-brusnicové chutney (-)",
             "price": "9.50 €"
           },
           {
-            "name": "B, 130g/200g Trhané rebierko zapečené s cheddarom a slaninkou v kváskovom vajíčkovom chlebíku, americké zemiaky, bylinková majonéza",
+            "name": "B, 140g/200g Poctivý segedín z hovädzieho a bravčového mäsa, naša parená knedľa",
             "price": "10.40 €"
           }
         ]
@@ -34,7 +34,7 @@
         "title": "🥗 Bezmäsité menu",
         "items": [
           {
-            "name": "C, 180g/200g Trio syrov – vyprážaný eidam a gouda, grilovaný oštiepok, petržlenové zemiaky, domáca tatárska omáčka",
+            "name": "C, 360g Hubové Arancini – risottové guľky s lesnými hubami a mozzarelou v parmezánovej strúhanke, kremová omáčka s hľuzovkou, rukola",
             "price": "9.50 €"
           }
         ]
@@ -43,11 +43,7 @@
         "title": "⭐ Špeciál menu",
         "items": [
           {
-            "name": "180g/200g Viedenský teľací rezeň, zemiakový šalát, citrón",
-            "price": "13.90 €"
-          },
-          {
-            "name": "0,6l Sviatočná kapustnica s bravčovým mäsom,údeným kolenom,mäsovými guľkami, klobásou a lesnými hubami, maďarský kváskový chlieb, kyslá smotana (1,7) – podávané bez dennej polievky",
+            "name": "0,6l Poľovnícky guláš z daniela s maďarským kváskovým chlebom (1) – podávané bez dennej polievky – podávané bez dennej polievky",
             "price": "9.50 €"
           }
         ]
