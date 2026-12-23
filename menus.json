@@ -1,45 +1,9 @@
 {
-  "generated": "2026-12-22T17:23:40.943745+01:00",
-  "date": "22.12.2026",
-  "dayName": "Utorok",
+  "generated": "2026-12-23T16:39:58.405108+01:00",
+  "date": "23.12.2026",
+  "dayName": "Streda",
   "lunchbreak": {
-    "sections": [
-      {
-        "title": "🥣 Polievky",
-        "items": [
-          {
-            "name": "Paradajková polievka s thajskou bazalkou",
-            "price": "v cene menu"
-          }
-        ]
-      },
-      {
-        "title": "🍖 Mäsové menu",
-        "items": [
-          {
-            "name": "A, 140g/200g Lokše plnené trhanou kačkou a kačacími pečienkami, červená kapusta, pražená cibuľka",
-            "price": "9.90 €"
-          },
-          {
-            "name": "B, 140g/200g Teľací paprikaš, špecle, kyslá smotana",
-            "price": "12.90 €"
-          }
-        ]
-      },
-      {
-        "title": "⭐ Špeciál menu",
-        "items": [
-          {
-            "name": "180g/200g Tvarohové guľky plnené jahodami, vanilková a čokoládová omáčka, perníkový crumble s pomarančovou kôrou, lyofilizované jahody",
-            "price": "8.90 €"
-          },
-          {
-            "name": "0,6l Tom Kha – thajská kokosová polievka s grilovanou maslovou rybou, tuniakom a krevetami, mrkvové rezance, edamame bôby, ryžové rezance, koriander,limetka – podávané bez dennej polievky",
-            "price": "10.90 €"
-          }
-        ]
-      }
-    ]
+    "sections": []
   },
   "fp": {
     "sections": [
@@ -51,27 +15,23 @@
             "price": "1 €"
           },
           {
-            "name": "Hrášková polievka",
+            "name": "Karfiolová polievka s haluškami",
             "price": "1 €"
           },
           {
-            "name": "Pečené kuracie stehno, dusená ryža, broskyňový kompót",
+            "name": "Vyprážaná kuracia kapsa (huby, syr), dusená ryža, tatárska omácka",
             "price": "8.40 €"
           },
           {
-            "name": "Bowl losos (grilovaný losos, jazmínová ryža, zelenina, edamame, mango, sezam, dresing)",
-            "price": "10.90 €"
+            "name": "Bowl kura (kuracie kúsky, jazmínová ryža, zelenina, edamame, mango, sezam, dresing)",
+            "price": "8.90 €"
           },
           {
-            "name": "Vyprážaný Parížsky kurací rezeň, zemiakové pyré, kyslá uhorka",
+            "name": "Bravčové na spôsob Viedenskej roštenky, volské oko, dusená ryža",
             "price": "8.40 €"
           },
           {
-            "name": "Bravčový Moravský vrabec, dusená kyslá kapusta, parená knedľa",
-            "price": "8.40 €"
-          },
-          {
-            "name": "Bryndzové pirohy, slaninka, mladá cibuľka",
+            "name": "Zemiakové placky s feta syrom, domáci dresing",
             "price": "7.90 €"
           },
           {
@@ -84,19 +44,19 @@
         "title": "🌱 Vegánske menu",
         "items": [
           {
-            "name": "Cviklová krémová polievka s pomarančovou šťavou",
+            "name": "Tekvicová krémová polievka so semiačkami",
             "price": "1 €"
           },
           {
-            "name": "Šošovicový guláš, pečené zemiaky",
+            "name": "Vyprážaný syr, steakové hranolky, tatárska omáčka",
             "price": "8.40 €"
           },
           {
-            "name": "Tempeh katov šleh, zemiaková placka",
+            "name": "Garden penne (paradajková omáčka, špenát, brokolica, sušené paradajky)",
             "price": "8.40 €"
           },
           {
-            "name": "Tofu alla capresse (paradajka, syr, bazalkové pesto), varené zemiaky s vňaťkou",
+            "name": "",
             "price": "8.40 €"
           },
           {
@@ -117,52 +77,27 @@
             "price": "0.70€"
           },
           {
-            "name": "Paradajková polievka so syrom",
-            "price": "0.90€"
+            "name": "Krúpová polievka so zeleninou",
+            "price": "0.80€"
           },
           {
-            "name": "Vyprážaný kurací karbonátok s údenou slaninou, zemiakové pyré, uhorka",
+            "name": "Grilované kuracie prsia, omáčka z pečených paprík, ryža",
             "price": "8.60€"
           },
           {
-            "name": "Vyprážaný kurací karbonátok s údenou slaninou, čerstvá zelenina",
+            "name": "Grilované kuracie prsia, omáčka z pečených paprík, čerstvá zelenina",
             "price": "8.60€"
           },
           {
-            "name": "Bravčový guláš s lečom, kolienka",
+            "name": "Bravčové guľky v paradajkovej omáčke, knedľa",
             "price": "8.40€"
           },
           {
-            "name": "Pečené kačacie stehno, dusená červená kapusta, knedľa",
-            "price": "10.50€"
-          },
-          {
-            "name": "Bryndzové halušky, oravská slaninka, pražená cibuľka",
-            "price": "8.40€"
-          }
-        ]
-      },
-      {
-        "title": "📋 Stála ponuka",
-        "items": [
-          {
-            "name": "Poké Bowl (kurací alebo tofu)",
-            "price": "8.90€"
-          },
-          {
-            "name": "Poké Bowl losos",
-            "price": "10.90€"
-          },
-          {
-            "name": "Vyprážaný syr s hranolkami a domácou tatárskou omáčkou",
-            "price": "7.90€"
-          },
-          {
-            "name": "Vyprážaný kurací rezeň s prílohou podľa želania",
+            "name": "Vyprážaný oštiepok, steakové hranolky, tatárska omáčka",
             "price": "8.40€"
           },
           {
-            "name": "Vyprážaný bravčový rezeň s prílohou podľa želania",
+            "name": "Palacinky s nutelou",
             "price": "8.40€"
           }
         ]
