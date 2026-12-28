@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-25T17:10:08.510131+01:00",
-  "date": "25.12.2026",
-  "dayName": "Piatok",
+  "generated": "2026-12-28T19:51:32.272386+01:00",
+  "date": "28.12.2026",
+  "dayName": "Pondelok",
   "lunchbreak": {
     "sections": []
   },
@@ -11,36 +11,32 @@
         "title": "🍽️ Denné menu",
         "items": [
           {
-            "name": "Hovädzí vývar s cestovinou",
+            "name": "Zeleninový vývar s cestovinou",
             "price": "1 €"
           },
           {
-            "name": "Frankfurtská polievka",
+            "name": "Lúsková polievka na kyslo",
             "price": "1 €"
           },
           {
-            "name": "Vyprážaná plnená kuracia (slanina, oštiepok), 1/2 ryža, 1/2 pečené zemiaky, uhorka",
+            "name": "Bravčový paprikáš, domáce halušky",
             "price": "8.40 €"
           },
           {
-            "name": "Bowl kura (jazmínová ryža, zelenina, edamame, mango, sezam, dresing)",
-            "price": "8.90 €"
-          },
-          {
-            "name": "Mletý bravčový rezeň so syrom, volské oko, opekané zemiaky, kapustový šalát",
+            "name": "Morčacia sekaná, volské oko, zemiakový prívarok, chlieb",
             "price": "8.40 €"
           },
           {
-            "name": "Vyprážaný syr v panko strúhanke, varené zemiaky, tatárska omáčka",
+            "name": "Kurací Cordon Blue, 1/2 ryža, 1/2 hranolky, tatárska omáčka",
             "price": "8.40 €"
           },
           {
-            "name": "Slivkové pirohy s makom s čučoriedkami, sladká posýpka, maslo",
+            "name": "Vyprážaný karfiol, varené zemiaky, tatárska omáčka",
             "price": "7.90 €"
           },
           {
-            "name": "Vyprážaný kurací Cordon Bleu, 1/2 ryža, 1/2 hranolky, tatárska omáčka",
-            "price": "8.60 €"
+            "name": "Garden tortila (zelenina), batátové hranolky, dresing",
+            "price": "8.40 €"
           }
         ]
       },
@@ -48,23 +44,23 @@
         "title": "🌱 Vegánske menu",
         "items": [
           {
-            "name": "Frankfurtská polievka",
+            "name": "",
             "price": "1 €"
           },
           {
-            "name": "Šošovicovo – mrkvové karbonátky, zemiaková kaša, kyslá uhorka",
+            "name": "",
             "price": "8.40 €"
           },
           {
-            "name": "Špenátové halušky so syrovou omáčkou, tempeh slaninka",
+            "name": "",
             "price": "8.40 €"
           },
           {
-            "name": "Plnená paprika na paradajkovej omáčke, varené zemiaky",
+            "name": "",
             "price": "8.40 €"
           },
           {
-            "name": "Bowl falafel (jazmínová ryža, zelenina, edamame, mango, sezam, dresing)",
+            "name": "",
             "price": "8.90 €"
           }
         ]
@@ -72,7 +68,66 @@
     ]
   },
   "fa": {
-    "sections": []
+    "sections": [
+      {
+        "title": "🍽️ Denné menu",
+        "items": [
+          {
+            "name": "Hrachová polievka",
+            "price": "0.80€"
+          },
+          {
+            "name": "Zeleninová polievka s detskou krupicou",
+            "price": "0.70€"
+          },
+          {
+            "name": "Kurací steak na krémovej horčicovej omáčke, ryža",
+            "price": "8.60€"
+          },
+          {
+            "name": "Kurací steak na krémovej horčicovej omáčke, dusená zelenina",
+            "price": "8.60€"
+          },
+          {
+            "name": "Bravčový rezeň vyprážaný v corn flakes, zemiaky",
+            "price": "8.40€"
+          },
+          {
+            "name": "Luskový prívarok na kyslo, varené vajíčko, varené zemiaky",
+            "price": "8.00€"
+          },
+          {
+            "name": "Zemiakové pirohy plnené džemom, sladká posýpka, maslo",
+            "price": "8.40€"
+          }
+        ]
+      },
+      {
+        "title": "📋 Stála ponuka",
+        "items": [
+          {
+            "name": "Poké Bowl (kurací alebo tofu)",
+            "price": "8.90€"
+          },
+          {
+            "name": "Poké Bowl losos",
+            "price": "10.90€"
+          },
+          {
+            "name": "Vyprážaný syr s hranolkami a domácou tatárskou omáčkou",
+            "price": "7.90€"
+          },
+          {
+            "name": "Vyprážaný kurací rezeň s prílohou podľa želania",
+            "price": "8.40€"
+          },
+          {
+            "name": "Vyprážaný bravčový rezeň s prílohou podľa želania",
+            "price": "8.40€"
+          }
+        ]
+      }
+    ]
   },
   "piknik": {
     "sections": []
