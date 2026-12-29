@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-28T20:39:13.665626+01:00",
-  "date": "28.12.2026",
-  "dayName": "Pondelok",
+  "generated": "2026-12-29T17:23:01.610846+01:00",
+  "date": "29.12.2026",
+  "dayName": "Utorok",
   "lunchbreak": {
     "sections": []
   },
@@ -11,32 +11,36 @@
         "title": "🍽️ Denné menu",
         "items": [
           {
-            "name": "Zeleninový vývar s cestovinou",
+            "name": "Šajtlava (hlávková kapusta, slanina, zemiaky, smotana)",
             "price": "1 €"
           },
           {
-            "name": "Lúsková polievka na kyslo",
+            "name": "Hovädzí vývar s cestovinou",
             "price": "1 €"
           },
           {
-            "name": "Bravčový paprikáš, domáce halušky",
+            "name": "Mletý bravčový rezeň, zemiaková kaša, kyslá obloha",
             "price": "8.40 €"
           },
           {
-            "name": "Morčacia sekaná, volské oko, zemiakový prívarok, chlieb",
+            "name": "Kurací Černohorský rezeň,strúhaný syr, zemiaková kaša, kyslá obloha",
             "price": "8.40 €"
           },
           {
-            "name": "Kurací Cordon Blue, 1/2 ryža, 1/2 hranolky, tatárska omáčka",
+            "name": "Kurací Stroganov, 1/2 ryža, 1/2 hranolky",
             "price": "8.40 €"
           },
           {
-            "name": "Vyprážaný karfiol, varené zemiaky, tatárska omáčka",
+            "name": "Vyprážaný syr, americké zemiaky, tatárska omáčka",
             "price": "7.90 €"
           },
           {
-            "name": "Garden tortila (zelenina), batátové hranolky, dresing",
+            "name": "Hubovo cícerová massala, pražená basmati ryža/ Vegan",
             "price": "8.40 €"
+          },
+          {
+            "name": "",
+            "price": ""
           }
         ]
       },
@@ -73,32 +77,32 @@
         "title": "🍽️ Denné menu",
         "items": [
           {
-            "name": "Hrachová polievka",
-            "price": "0.80€"
-          },
-          {
-            "name": "Zeleninová polievka s detskou krupicou",
+            "name": "Hovädzí vývar so zeleninou a rezancami",
             "price": "0.70€"
           },
           {
-            "name": "Kurací steak na krémovej horčicovej omáčke, ryža",
+            "name": "Gulášová polievka",
+            "price": "0.90€"
+          },
+          {
+            "name": "Kuracie prsia na provensálskej omáčke, ryža",
             "price": "8.60€"
           },
           {
-            "name": "Kurací steak na krémovej horčicovej omáčke, dusená zelenina",
+            "name": "Kuracie prsia na provensálskej omáčke, čerstvá zelenina",
             "price": "8.60€"
           },
           {
-            "name": "Bravčový rezeň vyprážaný v corn flakes, zemiaky",
+            "name": "Bravčový perkelt, kolienka",
             "price": "8.40€"
           },
           {
-            "name": "Luskový prívarok na kyslo, varené vajíčko, varené zemiaky",
+            "name": "Guľky plnené údeným mäsom, dusená kyslá kapusta, slaninka",
+            "price": "8.40€"
+          },
+          {
+            "name": "Domáci zeleninový karbonátok, varené zemiaky, dresing",
             "price": "8.00€"
-          },
-          {
-            "name": "Zemiakové pirohy plnené džemom, sladká posýpka, maslo",
-            "price": "8.40€"
           }
         ]
       },
