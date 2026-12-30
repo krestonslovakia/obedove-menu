@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-29T17:53:51.144806+01:00",
-  "date": "29.12.2026",
-  "dayName": "Utorok",
+  "generated": "2026-12-30T17:23:59.406726+01:00",
+  "date": "30.12.2026",
+  "dayName": "Streda",
   "lunchbreak": {
     "sections": []
   },
@@ -11,36 +11,32 @@
         "title": "🍽️ Denné menu",
         "items": [
           {
-            "name": "Šajtlava (hlávková kapusta, slanina, zemiaky, smotana)",
-            "price": "1 €"
-          },
-          {
             "name": "Hovädzí vývar s cestovinou",
             "price": "1 €"
           },
           {
-            "name": "Mletý bravčový rezeň, zemiaková kaša, kyslá obloha",
+            "name": "Ostro – kyslá polievka",
+            "price": "1 €"
+          },
+          {
+            "name": "Kuracie soté, zemiaková placka, strúhaný syr",
             "price": "8.40 €"
           },
           {
-            "name": "Kurací Černohorský rezeň,strúhaný syr, zemiaková kaša, kyslá obloha",
+            "name": "Bravčový steak na spôsob Viedenskej roštenky, 1/2 ryža, 1/2 hranolky",
             "price": "8.40 €"
           },
           {
-            "name": "Kurací Stroganov, 1/2 ryža, 1/2 hranolky",
+            "name": "Bravčová panenka, hríbiková omáčka, dusená ryža",
+            "price": "8.90 €"
+          },
+          {
+            "name": "Bryndzové halušky, opražená chrumkavá slanina",
             "price": "8.40 €"
           },
           {
-            "name": "Vyprážaný syr, americké zemiaky, tatárska omáčka",
-            "price": "7.90 €"
-          },
-          {
-            "name": "Hubovo cícerová massala, pražená basmati ryža/ Vegan",
+            "name": "Vyprážané syrové duo, steakové hranolky, vegan tatárska omáčka",
             "price": "8.40 €"
-          },
-          {
-            "name": "",
-            "price": ""
           }
         ]
       },
@@ -48,7 +44,7 @@
         "title": "🌱 Vegánske menu",
         "items": [
           {
-            "name": "",
+            "name": ".",
             "price": "1 €"
           },
           {
@@ -64,7 +60,7 @@
             "price": "8.40 €"
           },
           {
-            "name": "",
+            "name": "Hovädzí vývar s cestovinou 1,3,9",
             "price": "8.90 €"
           }
         ]
@@ -81,53 +77,28 @@
             "price": "0.70€"
           },
           {
-            "name": "Gulášová polievka",
-            "price": "0.90€"
+            "name": "Zemiaková polievka na kyslo",
+            "price": "0.80€"
           },
           {
-            "name": "Kuracie prsia na provensálskej omáčke, ryža",
+            "name": "Kuracia tikka massala, jazmínová ryža",
             "price": "8.60€"
           },
           {
-            "name": "Kuracie prsia na provensálskej omáčke, čerstvá zelenina",
+            "name": "Kuracia tikka massala, čerstvá zelenina",
             "price": "8.60€"
           },
           {
-            "name": "Bravčový perkelt, kolienka",
+            "name": "Bravčový rezeň Černohorský, syr, zemiaky",
             "price": "8.40€"
           },
           {
-            "name": "Guľky plnené údeným mäsom, dusená kyslá kapusta, slaninka",
-            "price": "8.40€"
-          },
-          {
-            "name": "Domáci zeleninový karbonátok, varené zemiaky, dresing",
-            "price": "8.00€"
-          }
-        ]
-      },
-      {
-        "title": "📋 Stála ponuka",
-        "items": [
-          {
-            "name": "Poké Bowl (kurací alebo tofu)",
+            "name": "Bravčová panenka, fazuľkové lusky so slaninkou, ryža",
             "price": "8.90€"
           },
           {
-            "name": "Poké Bowl losos",
-            "price": "10.90€"
-          },
-          {
-            "name": "Vyprážaný syr s hranolkami a domácou tatárskou omáčkou",
-            "price": "7.90€"
-          },
-          {
-            "name": "Vyprážaný kurací rezeň s prílohou podľa želania",
-            "price": "8.40€"
-          },
-          {
-            "name": "Vyprážaný bravčový rezeň s prílohou podľa želania",
-            "price": "8.40€"
+            "name": "Tekvicové halušky, smotanová omáčka s bylinkami, cibuľka",
+            "price": "8.00€"
           }
         ]
       }
